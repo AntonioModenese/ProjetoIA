@@ -1,0 +1,23 @@
+﻿<Application x:Class="projetoIA.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             StartupUri="view/MainWindow.xaml">
+
+    <Application.Resources>
+
+        <!-- Cores padrão da aplicação -->
+        <SolidColorBrush x:Key="CorFundo"
+                         Color="#1E1E1E"/>
+
+        <SolidColorBrush x:Key="CorPainel"
+                         Color="#252526"/>
+
+        <SolidColorBrush x:Key="CorDestaque"
+                         Color="#0078D4"/>
+
+        <SolidColorBrush x:Key="CorTexto"
+                         Color="#FFFFFF"/>
+
+    </Application.Resources>
+
+</Application>
